@@ -1,6 +1,6 @@
 import "@testing-library/jest-dom/vitest";
 
 // Mock browser scrolling for jsdom
-window.scrollTo = () => { };
+window.scrollTo = () => {};
 
-Element.prototype.scrollTo = () => { };
+Element.prototype.scrollTo = () => {};

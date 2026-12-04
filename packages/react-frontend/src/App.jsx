@@ -75,8 +75,8 @@ function RequireAuth() {
                 listSync.conflict
                   ? listSync.reload
                   : () => {
-                    void listSync.flush().catch(() => { });
-                  }
+                      void listSync.flush().catch(() => {});
+                    }
               }>
               {listSync.conflict
                 ? "Reload saved lists"

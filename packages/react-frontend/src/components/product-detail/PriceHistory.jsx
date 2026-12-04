@@ -12,11 +12,20 @@ export default function PriceHistory({ history, store }) {
         <div className="chart">
           <PriceChart points={history} />
           <div className="chart-labels">
-            <span>{shortDate(history[0].recorded_on)}: {money(history[0].price)}</span>
-            <span className="today">Today: {money(history[history.length - 1].price)}</span>
+            <span>
+              {shortDate(history[0].recorded_on)}:{" "}
+              {money(history[0].price)}
+            </span>
+            <span className="today">
+              Today: {money(history[history.length - 1].price)}
+            </span>
           </div>
         </div>
-      ) : <p className="muted">No 30 day history for this store yet.</p>}
+      ) : (
+        <p className="muted">
+          No 30 day history for this store yet.
+        </p>
+      )}
     </div>
   );
 }
