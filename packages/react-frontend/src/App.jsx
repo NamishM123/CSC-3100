@@ -116,7 +116,7 @@ function RequirePlace() {
   return <Outlet />;
 }
 
-function AppRoutes() {
+export function AppRoutes() {
   return (
     <Routes>
       <Route element={<PhoneShell />}>

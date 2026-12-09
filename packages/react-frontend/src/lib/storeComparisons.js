@@ -122,6 +122,7 @@ export function buildComparisonStores({
     location,
     radiusMi
   );
+
   return stores.map((store) => {
     const localProducts = catalog.prices
       .filter((price) => price.store_id === store.id)

@@ -41,6 +41,13 @@ export function distanceMiles(from, to) {
 }
 
 export function nearbyStores(stores, place, radiusMi) {
+  if (!place && !radiusMi) {
+    return stores.map((store) => ({
+      ...store,
+      distance_mi: null
+    }));
+  }
+
   const coordinates = coordinatesOf(place);
   const radius = Number(radiusMi);
   if (
