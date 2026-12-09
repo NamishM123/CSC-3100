@@ -1,4 +1,4 @@
--- Upgrade the original Price Pantry prototype to the schema.dbml lookup model.
+-- Upgrade the original Price Pantry prototype to the docs/schema.dbml lookup model.
 -- Apply once to a database initialized with the original supabase/schema.sql.
 -- This migration keeps all existing tables, columns, rows, and demo policies.
 -- Legacy prices/history/lists are retained; they are not fabricated into new

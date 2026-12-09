@@ -1,7 +1,10 @@
 # Price Pantry frontend
 
-Mobile-first React app for the Price Pantry prototype. On a wide
-screen it sits in a centered phone-width column.
+[Back to README](../README.md)
+
+Mobile-first React app for the Price Pantry prototype, with
+wider desktop layouts and top navigation. Source paths in this
+guide are relative to `packages/react-frontend/`.
 
 Screens follow the Team ANNA storyboard: Supabase sign-in and
 signup, location or ZIP, home search, results, product detail,
@@ -9,18 +12,18 @@ shopping list, cheapest total, nearby stores, and store detail.
 
 ## Scripts
 
-From this folder, or from the repo root with
-`-w react-frontend`:
+From the repository root:
 
 ```bash
-npm run dev
-npm run build
-npm run lint
+npm run dev -w react-frontend
+npm run build -w react-frontend
+npm run lint -w react-frontend
 ```
 
 The root `npm run dev` and `npm run build` scripts call this
-package. See the repository README for Supabase Auth setup,
-Google provider configuration, env vars, and Vercel settings.
+package. See the [project guide](./project-guide.md) for
+Supabase Auth setup, Google provider configuration, env vars,
+and Vercel settings.
 
 ## Item search
 
@@ -53,5 +56,5 @@ products or prices, or merge distinct retailer product IDs. Run
 the search examples without a database using:
 
 ```bash
-node --test src/lib/search.test.js
+node --test packages/react-frontend/src/lib/search.test.js
 ```
