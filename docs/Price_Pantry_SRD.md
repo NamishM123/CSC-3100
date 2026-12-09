@@ -1,5 +1,14 @@
 # Price Pantry Software Requirements Document
 
+[Back to README](../README.md)
+
+**Document status:** Final SRD requirements baseline for the
+course project. This describes intended product behavior and
+acceptance criteria; it is not a certification that all
+requirements have been implemented or tested. See the
+[current architecture](./architecture.md) and
+[UI prototype](./ui-prototype.md) for implementation scope.
+
 ## 1. Product Vision
 
 For budget-conscious grocery shoppers who need an easier way to find affordable groceries nearby, **Price Pantry** is a **grocery price-comparison and shopping-planning application** that helps users find the lowest-cost way to purchase everything on their grocery list. Unlike **Instacart**, Price Pantry compares item prices and availability across nearby stores to identify a single store that carries the complete list, while also showing whether alternatives such as splitting the trip or choosing equivalent products would provide worthwhile savings.

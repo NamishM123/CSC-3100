@@ -1,4 +1,4 @@
--- Price Pantry live-lookup schema, matching schema.dbml.
+-- Price Pantry live-lookup schema, matching docs/schema.dbml.
 -- Fresh Supabase projects only: run this file in the Supabase SQL Editor.
 -- For an existing prototype, use migrations/202610280001_live_lookup_schema.sql.
 -- Text IDs, nullability, and timestamps follow the DBML. Job states are enforced
