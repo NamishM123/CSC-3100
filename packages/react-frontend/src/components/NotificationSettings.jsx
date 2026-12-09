@@ -79,9 +79,11 @@ export default function NotificationSettings() {
                 ? backgroundPushAvailable
                   ? "Choose a delivery mode, then turn notifications on and allow browser permission."
                   : "Turn notifications on and allow browser permission. Keep this app open to receive alerts."
-                : state.notificationMode === "push"
-                  ? "The local server checks saved watches every minute while it is running. Keep this computer awake and online."
-                  : "This tab checks saved items every minute while it is open. Browser suspension can delay checks."}
+                : state.notificationPermission === "default"
+                  ? "Browser permission is still needed. Select Send test notification, then allow notifications when your browser asks."
+                  : state.notificationMode === "push"
+                    ? "The local server checks saved watches every minute while it is running. Keep this computer awake and online."
+                    : "This tab checks saved items every minute while it is open. Browser suspension can delay checks."}
         </p>
         {state.catalog.pricesAreDemo !== false ? (
           <p className="fine">
@@ -94,9 +96,7 @@ export default function NotificationSettings() {
             type="button"
             className="btn ghost"
             disabled={
-              !state.saleNotifications ||
-              state.notificationBusy ||
-              state.notificationPermission !== "granted"
+              !state.saleNotifications || state.notificationBusy
             }
             onClick={state.testNotification}>
             Send test notification
@@ -105,9 +105,7 @@ export default function NotificationSettings() {
             type="button"
             className="btn ghost"
             disabled={
-              !state.saleNotifications ||
-              state.notificationBusy ||
-              state.notificationPermission !== "granted"
+              !state.saleNotifications || state.notificationBusy
             }
             onClick={state.checkNotifications}>
             Check saved items now

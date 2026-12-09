@@ -300,6 +300,10 @@ export default function NotificationState({
     setError("");
     setStatus("");
     try {
+      // A saved opt-in can outlive browser permission. Request it directly
+      // from this click so a pending permission cannot strand the test button.
+      await requestNotificationPermission();
+      setPermission(notificationPermission());
       if (mode === "push") {
         await syncPush(JSON.parse(watchJson));
         const result = await pushAction(
@@ -316,8 +320,10 @@ export default function NotificationState({
           : "Saved items checked. New matching offers appear below; previously sent offers are not repeated."
       );
     } catch (failure) {
+      setReady(false);
       setError(failure.message);
     } finally {
+      setPermission(notificationPermission());
       setBusy(false);
     }
   }
