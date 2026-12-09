@@ -10,7 +10,8 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "test": "node --test src/lib/*.test.js",
+    "test": "node --test src/lib/*.test.js && npm run test:notifications",
+    "test:notifications": "vitest run src/state/NotificationState.test.jsx",
     "preview": "vite preview"
   },
   "dependencies": {
